@@ -1,0 +1,142 @@
+/* General Styling */
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    background-color: #f4f4f4;
+}
+
+/* Project Card */
+.project-card {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.project-card:hover {
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+}
+
+.project-info {
+    flex: 1;
+    padding-right: 20px;
+}
+
+.project-info h1 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 2rem;
+}
+
+.project-info p {
+    margin-bottom: 15px;
+    color: #666;
+    line-height: 1.6;
+}
+/* Carousel */
+.carousel {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    max-width: 50%;
+    margin-left: 20px;
+}
+
+.carousel-images {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+    position: relative;
+}
+
+.carousel-item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #000;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.carousel-item img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+/* Carousel Controls */
+.carousel-control {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #fff;
+    font-size: 24px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 10px;
+    cursor: pointer;
+    user-select: none;
+    transition: background-color 0.3s ease;
+}
+
+.carousel-control:hover {
+    background-color: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-control.prev {
+    left: 10px;
+}
+
+.carousel-control.next {
+    right: 10px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .project-card {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .project-info,
+    .carousel {
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .carousel {
+        order: -1;
+        margin-left: 0;
+    }
+}
+
+.home-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 20px; /* Increased padding for better visibility */
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    text-align: center; /* Ensures text is centered */
+    text-decoration: none; /* Removes underline from text */
+}
+
+.home-button:hover {
+    background-color: #0056b3;
+    color: #e6e6e6; /* Lightens text color on hover for contrast */
+    transform: translateY(-5px);
+}
+
+.preserve-whitespace {
+    white-space: pre-wrap;
+}

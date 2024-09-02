@@ -1,0 +1,50 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+  Project {{ project.title }}
+{% endblock %}
+
+{% block extrahead %}
+  <link rel="stylesheet" href="{% static 'css/project.css' %}">
+{% endblock %}
+
+{% block content %}
+  <div class="project-card">
+    <div class="project-info">
+      <h1>{{ project.title }}</h1>
+
+      {% if project.link %}
+        <p>
+          <a href="{{ project.link }}" target="_blank">View Project</a>
+        </p>
+      {% endif %}
+
+      <p class="preserve-whitespace">
+        {{ project.description }}
+      </p>
+      <a class="home-button" href="{% url 'home' %}">Back to Home</a>
+    </div>
+
+    {% if project.images.all %}
+    <div class="carousel">
+      <div class="carousel-images">
+        {% for image in project.images.all %}
+          <div class="carousel-item">
+            <img src="{{ image.image.url }}" alt="Project image" />
+          </div>
+        {% endfor %}
+      </div>
+
+      {% if project.images.count > 1 %}
+        <a class="carousel-control prev" onclick="moveSlide(-1)">&#10094;</a>
+        <a class="carousel-control next" onclick="moveSlide(1)">&#10095;</a>
+      {% endif %}
+    </div>
+    {% endif %}
+  </div>
+{% endblock %}
+
+{% block extra_js %}
+  <script src="{% static 'js/project.js' %}"></script>
+{% endblock %}

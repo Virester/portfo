@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Resume
+{% endblock title %}
+
+{% block extrahead %}
+<link rel="stylesheet" href="{% static 'css/resume.css' %}">
+{% endblock extrahead %}
+
+{% block content %}
+<div class="resume-container">
+    <div class="work-experience">
+        <h2>Work Experience</h2>
+        <ul>
+            <li>
+                <h3>Laboratory Assistant of Probability & Statistics</h3>
+                <p>Contract</p>
+                <p><em>Duration: April 2024 - July 2024</em></p>
+            </li>
+            <li>
+                <h3>Product IoT Engineer</h3>
+                <p>Internship</p>
+                <p><em>Duration: February 2024 - June 2024</em></p>
+            </li>
+            <li>
+                <h3>Organic Waste Recycling Machine Project: PLC Programmer and IoT Engineer</h3>
+                <p>Internship</p>
+                <p><em>Duration: August 2023 - January 2024</em></p>
+            </li>
+            <li>
+                <h3>Project-Based Virtual Intern: UI/UX Designer Niagahoster x Rakamin Academy</h3>
+                <p>Internship</p>
+                <p><em>Duration: November 2022 - December 2022</em></p>
+            </li>
+        </ul>
+    </div>
+    
+    <div class="certifications">
+        <h2>Certifications</h2>
+        <ul>
+            <li>
+                <h3><a href="https://www.credential.net/d9c28535-19b2-43ec-981a-131fdf86e1bb" target="_blank">IIoT Mini-Course</a></h3>
+                <p><em>Issued by: 4.0 Solutions</em></p>
+                <p><em>Date: May 2024</em></p>
+            </li>
+            <li>
+                <h3><a href="https://drive.google.com/file/d/15awevK0Oayj7rNNtvbh5z1bbpyFHMffM/view" target="_blank">Basic Programming PLC and HMI</a></h3>
+                <p><em>Issued by: PT. Canindo Daya Elektrika</em></p>
+                <p><em>Date: November 2023</em></p>
+            </li>
+            <li>
+                <h3><a href="https://drive.google.com/file/d/14MY6_2v89NthaHwKk3wjobjPsqDiugUQ/view" target="_blank">DATA ANALYSIS: FULLSTACK INTENSIVE BOOTCAMP</a></h3>
+                <p><em>Issued by: MySkill</em></p>
+                <p><em>Date: October 2023</em></p>
+            </li>
+            <li>
+                <h3><a href="https://drive.google.com/file/d/1owAgMHd5-i2IjQbVqfpDu68BvpmfVjY_/view" target="_blank">Intro To Data Analytics</a></h3>
+                <p><em>Issued by: RevoU</em></p>
+                <p><em>Date: October 2023</em></p>
+            </li>
+        </ul>
+    </div>
+</div>
+{% endblock content %}

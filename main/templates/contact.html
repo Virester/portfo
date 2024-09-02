@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Contact Page
+{% endblock title %}
+
+{% block extrahead %}
+<link rel="stylesheet" href="{% static 'css/contact.css' %}">
+{% endblock extrahead %}
+
+{% block content %}
+<div class="contact-container">
+    <div class="contact-details">
+        <h2>Contact Information</h2>
+        <p>Email: <a href="mailto:akhmalstudio@gmail.com">akhmalstudio@gmail.com</a></p>
+        <p>Phone (WhatsApp): <a href="tel:+6285782734484">+62 857 8273 4484</a></p>
+        
+        <div class="social-buttons">
+            <a class="social-button" onclick="window.open('https://www.linkedin.com/in/mohammad-akhmal-firdaus/', '_blank')">
+                <img src="{% static 'images/linkedin-logo.png' %}" alt="LinkedIn Logo">
+            </a>
+            <a class="social-button" onclick="window.open('https://www.instagram.com/akhmal_firdaus', '_blank')">
+                <img src="{% static 'images/instagram-logo.png' %}" alt="Instagram Logo">
+            </a>
+        </div>
+    </div>
+</div>
+{% endblock content %}
