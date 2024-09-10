@@ -54,7 +54,6 @@
     transition: transform 0.3s ease;
 }
 
-.work-experience li:hover,
 .certifications li:hover {
     transform: translateY(-5px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
