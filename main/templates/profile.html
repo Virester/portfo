@@ -7,19 +7,25 @@ Profile Page
 
 {% block extrahead %}
 <link rel="stylesheet" href="{% static 'css/profile.css' %}">
+<link rel="icon" href="{% static 'images/profile.png' %}" type="image/x-icon">
 {% endblock extrahead %}
 
 {% block content %}
 <div class="profile-container">
     <div class="profile-header">
-        <img src="{% static 'profile/ProfilePicture.jpg' %}" alt="Profile Picture" class="profile-pic">
+        <img id="profile-pic" src="{% static 'profile/ProfilePictureFormal.jpg' %}" alt="Profile Picture" class="profile-pic">
         <h1>Mohammad Akhmal Firdaus</h1>
         <p class="bio">Student at Trisakti University</p>
     </div>
     
     <div class="profile-details">
         <h2>About Me</h2>
-        <p>Hello! I'm Mohammad Akhmal Firdaus. As a final-year student in Informatics Engineering at Trisakti University's Faculty of Industrial Technology, I am recognized for my enthusiasm, reliability, honesty, responsibility, hard work, and commitment to continuous learning. My dedication to acquiring knowledge aligns with my strong interest in product development and project management within Information Technology. Throughout my academic journey, I have gained practical experience through internships in these areas, which have strengthened my theoretical foundation and provided me with essential hands-on skills. Additionally, I am fascinated by the rapidly evolving fields of AI and Machine Learning. I am excited by the prospect of exploring new concepts and methodologies in these areas and am eager to deepen my understanding and expertise.</p>
+        <p>Hello! I'm Mohammad Akhmal Firdaus. As a Freshgraduate student in Informatics Engineering at Trisakti University's Faculty of Industrial Technology, I am recognized for my enthusiasm, reliability, honesty, responsibility, hard work, and commitment to continuous learning. My dedication to acquiring knowledge aligns with my strong interest in product development and project management within Information Technology. Throughout my academic journey, I have gained practical experience through internships in these areas, which have strengthened my theoretical foundation and provided me with essential hands-on skills. Additionally, I am fascinated by the rapidly evolving fields of AI and Machine Learning. I am excited by the prospect of exploring new concepts and methodologies in these areas and am eager to deepen my understanding and expertise.</p>
     </div>
 </div>
+<script>
+    document.getElementById('profile-pic').addEventListener('click', function() {
+        this.classList.toggle('profile-pic-clicked');
+    });
+</script>
 {% endblock content %}

@@ -22,7 +22,6 @@
     object-fit: cover;
     border: 4px solid #007BFF; /* Add a border for emphasis */
 }
-
 .profile-header h1 {
     margin: 20px 0 10px;
     color: #333;
@@ -53,4 +52,12 @@
     color: #333;
     line-height: 1.8; /* Increased line height for improved readability */
     font-size: 1.1rem; /* Slightly larger font size for body text */
+}
+
+.profile-pic-clicked {
+    transform: scale(3);
+}
+
+.profile-pic:hover{
+    cursor: pointer;
 }

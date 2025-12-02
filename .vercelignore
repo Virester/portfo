@@ -1,0 +1,20 @@
+# Abaikan Virtual Environment (Wajib)
+venv/
+
+# Abaikan file/folder Python/Django yang tidak diperlukan
+__pycache__/
+*.pyc
+
+# Abaikan file data lokal (Wajib)
+*.sqlite3
+db.sqlite3
+
+# Abaikan folder media yang besar (Wajib)
+# Perhatikan struktur Anda: media/ ada di dalam main/
+main/media/ 
+
+# Abaikan folder dan file pengembangan lokal
+.vscode/
+.git/
+*.env
+*.log

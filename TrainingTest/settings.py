@@ -26,7 +26,9 @@ SECRET_KEY = 'django-insecure-t(o*a=rm)melv20$f+ghbfe-ab*&a6#b9+=rjap@f&u6dikwxn
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['127.0.0.1', '.vercel.app']
+# ALLOWED_HOSTS = ['127.0.0.1', '.vercel.app']
+# ALLOWED_HOSTS = ['.vercel.app', 'portfo.vercel.app', '127.0.0.1', 'localhost']
+ALLOWED_HOSTS = ['portfo-django.onrender.com', 'localhost', '127.0.0.1']
 
 
 # Application definition
